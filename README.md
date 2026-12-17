@@ -134,4 +134,4 @@ This project was developed collaboratively. We appreciate the contributions and 
 
 ## License and attribution
 
-The repository is licensed under the MIT License. The source identifies `tubakhxn` as creator; the license names Tuba Khan as copyright holder.
+The repository is licensed under the MIT License and then The source identifies `tubakhxn` as creator; the license names Tuba Khan as copyright holder.
